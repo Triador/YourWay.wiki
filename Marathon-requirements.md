@@ -1,0 +1,6 @@
+- Chat (forum)
+- Title
+- Description
+- Duration
+- Participants (button, may be link to other page) (user, book, progress)
+- Image ?
